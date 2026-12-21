@@ -44,7 +44,7 @@ function Hero() {
           <Reveal kind="up" delay={100}>
             <div className="eyebrow" style={{ marginBottom: 36 }}>
               <span className="gold-mark"></span>
-              Management Consulting · Ota, Gunma
+              Management Consulting · Takasaki, Gunma
             </div>
           </Reveal>
 

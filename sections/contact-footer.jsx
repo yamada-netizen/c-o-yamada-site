@@ -174,7 +174,7 @@ function Contact() {
                       コンサルティングオフィス山田
                     </div>
                     <div style={{ fontSize: 12, color: 'rgba(255,255,255,.55)', marginTop: 6 }}>
-                      群馬県太田市 — オンライン対応可
+                      群馬県高崎市 — オンライン対応可
                     </div>
                   </div>
                 </div>
@@ -216,14 +216,14 @@ function Footer() {
             </div>
             <p style={{ fontSize: 13, lineHeight: 2, color: 'rgba(255,255,255,.6)', maxWidth: 380 }}>
               財務×心理で中小企業の意思決定を支援。
-              群馬県太田市を拠点に、経営の本質に向き合う伴走型コンサルティングを提供しています。
+              群馬県高崎市を拠点に、経営の本質に向き合う伴走型コンサルティングを提供しています。
             </p>
           </div>
 
           {[
             { h: 'Menu', items: [['強み', '#features'], ['経営改善計画', '#business-405'], ['財務研修', '#seminar'], ['代表紹介', '#about']] },
             { h: 'Service', items: [['サービス', '#service'], ['支援実績', '#cases'], ['流れ', '#flow'], ['お問い合わせ', '#contact']] },
-            { h: 'Contact', items: [['yamada@os-coy.com', 'mailto:yamada@os-coy.com'], ['群馬県太田市', null], ['オンライン対応可', null]] },
+            { h: 'Contact', items: [['yamada@os-coy.com', 'mailto:yamada@os-coy.com'], ['群馬県高崎市', null], ['オンライン対応可', null]] },
           ].map((col, ci) => (
             <div key={ci}>
               <div className="seq-num" style={{ color: 'var(--gold-500)', marginBottom: 22, fontSize: 11 }}>

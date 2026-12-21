@@ -7,7 +7,7 @@ function TopBar() {
         <span>認定経営革新等支援機関</span>
         <span>中小企業診断士登録</span>
         <span>REBT心理士</span>
-        <span>群馬県太田市</span>
+        <span>群馬県高崎市</span>
       </div>
       <div className="meta">
         <span>EN / JA</span>
@@ -25,7 +25,7 @@ function Header() {
           <img src="logo.png" alt="" />
           <div className="wordmark">
             Consulting Office YAMADA
-            <small>Est. — Ota, Gunma</small>
+            <small>Est. — Takasaki, Gunma</small>
           </div>
         </a>
         <nav className="nav-links">
