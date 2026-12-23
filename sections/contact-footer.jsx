@@ -140,7 +140,7 @@ function Contact() {
               </p>
             </Reveal>
 
-            {/* 連絡先一覧(Email/Office) */}
+            {/* 連絡先一覧(Email/LINE/Office) */}
             <Reveal delay={1000}>
               <div style={{ marginBottom: 24 }}>
                 <div style={{
@@ -159,6 +159,24 @@ function Contact() {
                     </a>
                     <div style={{ fontSize: 12, color: 'rgba(255,255,255,.55)', marginTop: 6 }}>
                       24時間受付・原則翌営業日までに返信
+                    </div>
+                  </div>
+                </div>
+                {/* 公式LINE（友だち追加ボタンはLINE公式の画像をそのまま使う） */}
+                <div style={{
+                  display: 'grid', gridTemplateColumns: '110px 1fr',
+                  padding: '20px 0',
+                  borderBottom: '1px solid rgba(255,255,255,.18)',
+                  alignItems: 'center',
+                }}>
+                  <div className="seq-num" style={{ color: 'var(--gold-500)' }}>— LINE</div>
+                  <div>
+                    <a href="https://lin.ee/RNEUsQ2" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', lineHeight: 0 }}>
+                      <img src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png" alt="友だち追加" height="36" style={{ height: 36, width: 'auto', border: 0 }}/>
+                    </a>
+                    <div style={{ fontSize: 12, color: 'rgba(255,255,255,.55)', marginTop: 8, lineHeight: 1.8 }}>
+                      公式LINEでもご相談・日程のご連絡を受け付けています。<br/>
+                      友だち追加のあと、会社名とお名前をお送りください。
                     </div>
                   </div>
                 </div>
