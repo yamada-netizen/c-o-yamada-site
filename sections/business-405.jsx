@@ -12,7 +12,7 @@ function Business405() {
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.2fr', gap: 80, alignItems: 'end', marginBottom: 80 }}>
           <Reveal>
             <div className="section-num" style={{ marginBottom: 24 }}>
-              <span className="gold-mark"></span>§ 03 — Business Improvement
+              <span className="gold-mark"></span>§ 06 — Business Improvement
             </div>
             <h2 className="section-title">
               経営改善計画策定<br/>

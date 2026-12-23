@@ -1063,3 +1063,10 @@ body { zoom: var(--z); }
 @media (max-width: 640px) {
   .ai-examples li { font-size: 15px; padding: 8px 14px; }
 }
+
+/* AI活用支援: 支援事例 */
+@media (max-width: 960px) {
+  #ai-support .ai-case { padding: 32px 24px !important; gap: 24px !important; }
+  #ai-support .ai-case-figure { justify-content: flex-start !important; }
+  #ai-support .ai-case .pc-only { display: none; }
+}

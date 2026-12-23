@@ -79,10 +79,10 @@ function ContactForm() {
         <label style={labelStyle}>ご相談内容</label>
         <select value={topic} onChange={(e) => setTopic(e.target.value)}>
           <option>経営伴走</option>
-          <option>405事業(経営改善計画)</option>
-          <option>補助金(事業計画書の作成支援)</option>
           <option>AI活用支援</option>
+          <option>補助金(事業計画書の作成支援)</option>
           <option>財務研修</option>
+          <option>405事業(経営改善計画)</option>
           <option>その他</option>
         </select>
       </div>
@@ -242,7 +242,7 @@ function Footer() {
           </div>
 
           {[
-            { h: 'Menu', items: [['強み', '#features'], ['経営改善計画', '#business-405'], ['補助金', '#subsidy'], ['AI活用', '#ai-support'], ['財務研修', '#seminar'], ['代表紹介', '#about']] },
+            { h: 'Menu', items: [['強み', '#features'], ['AI活用', '#ai-support'], ['補助金', '#subsidy'], ['財務研修', '#seminar'], ['経営改善計画', '#business-405'], ['代表紹介', '#about']] },
             { h: 'Service', items: [['サービス', '#service'], ['支援実績', '#cases'], ['流れ', '#flow'], ['お問い合わせ', '#contact']] },
             { h: 'Contact', items: [['yamada@os-coy.com', 'mailto:yamada@os-coy.com'], ['群馬県高崎市', null], ['オンライン対応可', null]] },
           ].map((col, ci) => (

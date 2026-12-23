@@ -26,7 +26,7 @@ function AiSupport() {
           <div>
             <Reveal>
               <div className="section-num" style={{ marginBottom: 28 }}>
-                <span className="gold-mark"></span>§ 05 — AI for Small Business
+                <span className="gold-mark"></span>§ 03 — AI for Small Business
               </div>
             </Reveal>
             <Reveal delay={100}>
@@ -59,6 +59,32 @@ function AiSupport() {
             </Reveal>
           ))}
         </div>
+
+        {/* 支援事例（社名は出さない） */}
+        <Reveal>
+          <div className="ai-case" style={{
+            display: 'grid', gridTemplateColumns: '1.3fr 1fr', gap: 48, alignItems: 'center',
+            marginTop: 64, padding: '44px 48px',
+            border: '1px solid rgba(255,255,255,.22)', borderLeft: '3px solid var(--gold-500)',
+            background: 'rgba(255,255,255,.04)',
+          }}>
+            <div>
+              <div className="seq-num" style={{ color: 'var(--gold-500)', marginBottom: 16 }}>— Case Study</div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap', marginBottom: 18 }}>
+                <span style={{ fontSize: 14, color: 'var(--paper)', border: '1px solid rgba(255,255,255,.35)', padding: '4px 12px' }}>建具製造業</span>
+                <span className="serif" style={{ fontSize: 15, color: 'rgba(255,255,255,.7)' }}>支援事例</span>
+              </div>
+              <div className="serif" style={{ fontSize: 24, fontWeight: 600, lineHeight: 1.6 }}>
+                事務作業をAIに置き換え、<br className="pc-only"/>1週間かかっていた作業を半日に。
+              </div>
+            </div>
+            <div className="ai-case-figure" style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'center', gap: 18, flexWrap: 'wrap' }}>
+              <span className="serif" style={{ fontSize: 34, fontWeight: 500, color: 'rgba(255,255,255,.6)' }}>1週間</span>
+              <span style={{ fontSize: 28, color: 'var(--gold-500)' }}>→</span>
+              <span className="serif" style={{ fontSize: 56, fontWeight: 600, color: 'var(--gold-500)' }}>半日</span>
+            </div>
+          </div>
+        </Reveal>
 
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 80, marginTop: 64 }}>
           <Reveal>

@@ -33,10 +33,10 @@ function Header() {
         </a>
         <nav className="nav-links">
           <a href="#features">強み</a>
-          <a href="#business-405">経営改善計画</a>
-          <a href="#subsidy">補助金</a>
           <a href="#ai-support">AI活用</a>
+          <a href="#subsidy">補助金</a>
           <a href="#seminar">財務研修</a>
+          <a href="#business-405">経営改善計画</a>
           <a href="#about">代表紹介</a>
           <a href="#cases">支援実績</a>
           <a href="#journal">記事</a>
