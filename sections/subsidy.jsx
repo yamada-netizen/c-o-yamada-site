@@ -2,10 +2,10 @@
 
 function Subsidy() {
   const stats = [
-    { n: '01', label: '補助金採択率', to: 90, unit: '%', tail: '以上', note: '当事務所が申請を支援した案件' },
-    { n: '02', label: '事業計画の策定', to: 10, unit: '件', tail: '以上／年', note: '補助金申請・経営改善などの事業計画' },
+    { n: '01', label: '補助金採択率', to: 90, unit: '%', tail: '以上', note: '当事務所が事業計画書の作成を支援した案件' },
+    { n: '02', label: '事業計画の策定', to: 10, unit: '件', tail: '以上／年', note: '補助金・経営改善などの事業計画' },
   ];
-  // 補助金の申請を支援した業種（製造 → 建設 → 卸・小売 → サービスの順）
+  // 補助金の事業計画書の作成を支援した業種（製造 → 建設 → 卸・小売 → サービスの順）
   const industries = [
     '食品製造業', '半導体製造業', '金属切削加工業', '鉄骨製造業', '建具製造業',
     '住宅建築業', '服飾卸売業', '自動車小売業',
@@ -29,7 +29,7 @@ function Subsidy() {
           </div>
           <Reveal delay={200}>
             <p style={{ fontSize: 17, lineHeight: 2.1, color: 'var(--ink-700)', maxWidth: 560 }}>
-              事業計画書の作成から申請まで、財務の視点で支援しています。
+              補助金の事業計画書の作成を、財務の視点で支援しています。
               数字の裏付けがある計画で、採択とその後の実行につなげます。
             </p>
           </Reveal>
@@ -60,17 +60,18 @@ function Subsidy() {
         <Reveal delay={150}>
           <div style={{ marginTop: 56 }}>
             <div className="eyebrow" style={{ marginBottom: 20 }}>
-              補助金の支援実績がある業種 — <span style={{ fontWeight: 600 }}>{industries.length}</span> Industries
+              補助金の支援実績がある業種 — <span style={{ fontWeight: 600 }}>{industries.length}</span>+ Industries
             </div>
             <ul className="subsidy-industries">
               {industries.map(x => <li key={x}>{x}</li>)}
+              <li className="more">ほか</li>
             </ul>
           </div>
         </Reveal>
 
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 24, flexWrap: 'wrap', marginTop: 40 }}>
           <div style={{ fontSize: 14, color: 'var(--ink-500)' }}>
-            ※2026年12月時点。採択率は、当事務所が申請を支援した案件の実績です。
+            ※2026年12月時点。採択率は、当事務所が事業計画書の作成を支援した案件の実績です。
           </div>
           <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
             <a className="btn btn-dark" href="#contact">補助金について相談する <span className="arrow"></span></a>

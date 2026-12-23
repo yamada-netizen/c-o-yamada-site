@@ -1031,6 +1031,10 @@ p, li, .flow-desc, .journal-excerpt { text-wrap: pretty; }
   background: var(--white); border: 1px solid var(--rule);
   padding: 9px 18px; white-space: nowrap;
 }
+/* 最後の「ほか」は枠なしの文字だけにする */
+.subsidy-industries li.more {
+  background: none; border-color: transparent; color: var(--ink-500); padding-left: 4px;
+}
 @media (max-width: 640px) {
   .subsidy-industries li { font-size: 15px; padding: 8px 14px; }
 }
