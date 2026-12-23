@@ -42,7 +42,7 @@ function Cases() {
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: 80 }}>
           <Reveal>
             <div className="section-num" style={{ marginBottom: 24 }}>
-              <span className="gold-mark"></span>§ 06 — Cases
+              <span className="gold-mark"></span>§ 07 — Cases
             </div>
             <h2 className="section-title">
               支援実績。

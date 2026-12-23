@@ -111,7 +111,7 @@ function Contact() {
           <div>
             <Reveal>
               <div className="section-num" style={{ marginBottom: 28 }}>
-                <span className="gold-mark"></span>§ 10 — Contact
+                <span className="gold-mark"></span>§ 11 — Contact
               </div>
             </Reveal>
 

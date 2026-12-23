@@ -5,7 +5,7 @@ function Hero() {
     <section id="top" style={{
       position: 'relative',
       padding: '64px 48px 120px',
-      minHeight: '92vh',
+      minHeight: 'calc(92vh / var(--z, 1))',
       display: 'flex',
       flexDirection: 'column',
       justifyContent: 'center',
@@ -61,7 +61,7 @@ function Hero() {
             style={{
               fontFamily: 'Noto Serif JP, serif',
               fontWeight: 600,
-              fontSize: 'clamp(56px, 7vw, 110px)',
+              fontSize: 'calc(clamp(56px, 7vw, 110px) / var(--z, 1))',
               lineHeight: 1.18,
               letterSpacing: '-0.02em',
               color: 'var(--ink-900)',

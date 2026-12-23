@@ -14,7 +14,7 @@ function Seminar() {
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.2fr', gap: 80, alignItems: 'end', marginBottom: 80 }}>
           <Reveal>
             <div className="section-num" style={{ marginBottom: 24 }}>
-              <span className="gold-mark"></span>§ 04 — Seminar
+              <span className="gold-mark"></span>§ 05 — Seminar
             </div>
             <h2 className="section-title">
               誰でもわかる<br/>

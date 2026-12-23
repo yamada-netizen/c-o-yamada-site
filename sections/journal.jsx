@@ -52,7 +52,7 @@ function Journal() {
           <div>
             <Reveal>
               <div className="section-num" style={{ marginBottom: 24 }}>
-                <span className="gold-mark"></span>§ 07 — Journal
+                <span className="gold-mark"></span>§ 08 — Journal
               </div>
             </Reveal>
             <Reveal delay={120}>
