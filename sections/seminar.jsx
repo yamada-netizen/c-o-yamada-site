@@ -22,7 +22,7 @@ function Seminar() {
             </h2>
           </Reveal>
           <Reveal delay={140}>
-            <p style={{ fontSize: 16, lineHeight: 2.1, color: 'var(--ink-700)', maxWidth: 540 }}>
+            <p style={{ fontSize: 17, lineHeight: 2.1, color: 'var(--ink-700)', maxWidth: 540 }}>
               数字に苦手意識がある方でも、具体的な行動につながる研修。多くの方が「数字に苦手意識があっても理解できた」「具体的な行動につながった」と評価してくださいました。
             </p>
           </Reveal>
@@ -49,7 +49,7 @@ function Seminar() {
                     padding: '24px 0', borderBottom: '1px solid var(--rule)',
                     alignItems: 'baseline',
                   }}>
-                    <div className="italic-en" style={{ fontSize: 14, color: 'var(--ink-500)', letterSpacing: '.04em' }}>{d}</div>
+                    <div className="italic-en" style={{ fontSize: 15, color: 'var(--ink-500)', letterSpacing: '.04em' }}>{d}</div>
                     <div className="serif" style={{ fontSize: 17, fontWeight: 500, color: 'var(--ink-900)' }}>「{t}」</div>
                     <div style={{ color: 'var(--gold-600)', fontSize: 16, textAlign: 'right' }}>→</div>
                   </div>
@@ -65,7 +65,7 @@ function Seminar() {
                 <div className="eyebrow" style={{ color: 'var(--gold-600)', marginBottom: 12 }}>
                   対象 / Target
                 </div>
-                <div style={{ fontSize: 13.5, color: 'var(--ink-700)', lineHeight: 1.85 }}>
+                <div style={{ fontSize: 16, color: 'var(--ink-700)', lineHeight: 1.85 }}>
                   幹部社員向け · 経営者勉強会 · 商工会・金融機関での登壇
                 </div>
               </div>
@@ -83,10 +83,10 @@ function Seminar() {
                   height: '100%',
                 }}>
                   <div className="serif" style={{ fontSize: 56, color: 'var(--gold-500)', lineHeight: .8, marginBottom: 4, fontWeight: 600 }}>"</div>
-                  <p style={{ fontSize: 13.5, lineHeight: 2, color: 'var(--ink-700)', marginBottom: 24, fontWeight: 400 }}>
+                  <p style={{ fontSize: 16, lineHeight: 2, color: 'var(--ink-700)', marginBottom: 24, fontWeight: 400 }}>
                     {c.q}
                   </p>
-                  <div className="eyebrow" style={{ color: 'var(--gold-600)', fontSize: 11 }}>— {c.t}</div>
+                  <div className="eyebrow" style={{ color: 'var(--gold-600)', fontSize: 13 }}>— {c.t}</div>
                 </div>
               </Reveal>
             ))}

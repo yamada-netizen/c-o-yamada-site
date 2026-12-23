@@ -15,7 +15,7 @@ function Hero() {
       <div style={{
         position: 'absolute', top: 40, left: 48, right: 48,
         display: 'flex', justifyContent: 'space-between', alignItems: 'center',
-        fontSize: 11, letterSpacing: '.16em', color: 'var(--ink-500)',
+        fontSize: 13, letterSpacing: '.16em', color: 'var(--ink-500)',
       }}>
         <Reveal kind="up" delay={0}>
           <span className="italic-en">§ 2026 — Annual Report</span>
@@ -50,10 +50,11 @@ function Hero() {
 
           <KineticMixed
             tag="h1"
+            phrases
             parts={[
               { text: '財務' },
               { text: '×', accent: true },
-              { text: '心理で\n中小企業の\n意思決定を' },
+              { text: '心理で\n中小企業の\n意思決定を|' },
               { text: '支援する', accent: true },
               { text: '。' },
             ]}
@@ -101,7 +102,7 @@ function Hero() {
               background: 'var(--paper-2)', padding: 18,
             }}>
               <img src="profile.jpg" alt="山田裕一"
-                style={{ width: '100%', height: 580, objectFit: 'cover', objectPosition: 'center 22%', display: 'block' }}/>
+                style={{ width: '100%', height: 580, objectFit: 'cover', objectPosition: '34% 22%', display: 'block' }}/>
               <div style={{
                 position: 'absolute', top: -14, right: -14,
                 width: 48, height: 48, background: 'var(--gold-500)',
@@ -120,11 +121,11 @@ function Hero() {
               <div className="serif" style={{ fontSize: 24, fontWeight: 600, lineHeight: 1.3 }}>
                 山田 裕一
               </div>
-              <div className="italic-en" style={{ fontSize: 14, color: 'rgba(255,255,255,.6)', marginTop: 2 }}>
+              <div className="italic-en" style={{ fontSize: 15, color: 'rgba(255,255,255,.6)', marginTop: 2 }}>
                 Yuichi Yamada
               </div>
               <div style={{ height: 1, background: 'rgba(255,255,255,.2)', margin: '14px 0' }}/>
-              <div style={{ fontSize: 11, color: 'rgba(255,255,255,.7)', letterSpacing: '.06em', lineHeight: 1.7 }}>
+              <div style={{ fontSize: 13, color: 'rgba(255,255,255,.7)', letterSpacing: '.06em', lineHeight: 1.7 }}>
                 中小企業診断士 / REBT心理士
               </div>
             </div>
@@ -171,7 +172,7 @@ function StatsBand() {
                 <div className="serif" style={{ fontSize: 16, color: 'var(--paper)', fontWeight: 500, marginBottom: 4 }}>
                   {s.label}
                 </div>
-                <div className="italic-en" style={{ fontSize: 12, color: 'rgba(255,255,255,.5)' }}>
+                <div className="italic-en" style={{ fontSize: 14, color: 'rgba(255,255,255,.5)' }}>
                   {s.sub}
                 </div>
               </div>

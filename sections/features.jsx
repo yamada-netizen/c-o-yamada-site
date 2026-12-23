@@ -40,16 +40,16 @@ function Features() {
                 height: '100%',
                 cursor: 'default',
               }}>
-                <div className="seq-num" style={{ marginBottom: 32, fontSize: 13 }}>— {s.n}</div>
+                <div className="seq-num" style={{ marginBottom: 32, fontSize: 15 }}>— {s.n}</div>
                 <div style={{ display: 'flex', alignItems: 'baseline', gap: 14, marginBottom: 22 }}>
                   <div className="serif" style={{ fontSize: 24, fontWeight: 600, color: 'var(--ink-900)', lineHeight: 1.3 }}>
                     {s.t}
                   </div>
                 </div>
-                <div className="italic-en" style={{ fontSize: 14, color: 'var(--gold-600)', marginBottom: 22 }}>
+                <div className="italic-en" style={{ fontSize: 15, color: 'var(--gold-600)', marginBottom: 22 }}>
                   {s.en}
                 </div>
-                <div style={{ fontSize: 13.5, lineHeight: 1.95, color: 'var(--ink-700)' }}>
+                <div style={{ fontSize: 16, lineHeight: 1.95, color: 'var(--ink-700)' }}>
                   {s.d}
                 </div>
               </div>

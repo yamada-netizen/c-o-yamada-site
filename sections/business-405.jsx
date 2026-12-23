@@ -20,7 +20,7 @@ function Business405() {
             </h2>
           </Reveal>
           <Reveal delay={160}>
-            <p style={{ fontSize: 16, lineHeight: 2, color: 'rgba(255,255,255,.78)', maxWidth: 540 }}>
+            <p style={{ fontSize: 17, lineHeight: 2, color: 'rgba(255,255,255,.78)', maxWidth: 540 }}>
               国が認定した専門家として、資金繰りにお困りの事業者様を支援します。借入金の返済を一時止めるか、減額するためのご支援を、金融機関様への橋渡しとともに。
             </p>
           </Reveal>
@@ -31,7 +31,7 @@ function Business405() {
             <div className="serif italic-en" style={{ fontSize: 18, color: 'var(--gold-500)', marginBottom: 18 }}>
               What is 405 Business?
             </div>
-            <p style={{ fontSize: 15, lineHeight: 2.1, color: 'rgba(255,255,255,.85)', marginBottom: 32 }}>
+            <p style={{ fontSize: 17, lineHeight: 2.1, color: 'rgba(255,255,255,.85)', marginBottom: 32 }}>
               国が認定した専門家の支援を受け、金融支援を伴う本格的な経営改善計画を策定する場合、
               <span style={{ color: 'var(--gold-500)', fontWeight: 600 }}>費用の３分の２を国が補助</span>
               する支援事業です。
@@ -62,15 +62,15 @@ function Business405() {
 
           <Reveal kind="right" delay={200}>
             <div className="hover-image" style={{ position: 'relative' }}>
-              <img src="meeting.png" alt="経営支援ミーティング"
-                style={{ width: '100%', height: 380, objectFit: 'cover', display: 'block', filter: 'grayscale(.2) brightness(.92)' }}/>
+              <img src="meeting.png" alt="経営支援ミーティング" className="photo-meeting"
+                style={{ width: '100%', height: 380, objectFit: 'cover', objectPosition: '42% 50%', display: 'block', filter: 'grayscale(.2) brightness(.92)' }}/>
               <div style={{
                 position: 'absolute', top: -10, right: -10,
                 width: 36, height: 36, background: 'var(--gold-500)',
               }}/>
               <div style={{
                 position: 'absolute', bottom: 20, left: 20,
-                fontSize: 11, color: 'rgba(255,255,255,.7)', letterSpacing: '.16em',
+                fontSize: 13, color: 'rgba(255,255,255,.7)', letterSpacing: '.16em',
               }}>
                 CLIENT SESSION — 2026
               </div>

@@ -15,7 +15,7 @@ function Service() {
             </h2>
           </Reveal>
           <Reveal delay={120}>
-            <div className="italic-en" style={{ fontSize: 14, color: 'var(--ink-500)' }}>
+            <div className="italic-en" style={{ fontSize: 15, color: 'var(--ink-500)' }}>
               Hands-on Management Consulting
             </div>
           </Reveal>
@@ -27,7 +27,7 @@ function Service() {
             border: '1px solid var(--rule)', background: 'var(--paper)',
           }}>
             <div style={{ padding: '56px 56px', borderRight: '1px solid var(--rule)' }}>
-              <p style={{ fontSize: 16, lineHeight: 2.1, color: 'var(--ink-700)', marginBottom: 48, maxWidth: 540 }}>
+              <p style={{ fontSize: 17, lineHeight: 2.1, color: 'var(--ink-700)', marginBottom: 48, maxWidth: 540 }}>
                 月次での定例ミーティングを通じて、経営課題の解決を伴走支援します。
                 財務分析、戦略立案、組織改善まで、経営全般をカバーします。
               </p>
@@ -41,7 +41,7 @@ function Service() {
                   <span className="counter-num">8</span>
                   <span className="serif" style={{ fontSize: 32, fontWeight: 500, color: 'var(--ink-700)' }}>万円〜</span>
                 </div>
-                <div style={{ fontSize: 13, color: 'var(--ink-500)' }}>（税別）</div>
+                <div style={{ fontSize: 15, color: 'var(--ink-500)' }}>（税別）</div>
               </div>
 
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px 32px' }}>
@@ -54,7 +54,7 @@ function Service() {
                 ].map((f, i) => (
                   <Reveal key={i} delay={i * 80}>
                     <div style={{
-                      fontSize: 14, color: 'var(--ink-900)',
+                      fontSize: 15, color: 'var(--ink-900)',
                       paddingLeft: 22, position: 'relative',
                       paddingTop: 4, paddingBottom: 4,
                     }}>
@@ -85,7 +85,7 @@ function Service() {
                 ].map((t, i) => (
                   <Reveal key={i} delay={i * 100}>
                     <li className="serif" style={{
-                      fontSize: 15, lineHeight: 1.75, fontWeight: 500,
+                      fontSize: 16, lineHeight: 1.75, fontWeight: 500,
                       color: 'var(--ink-900)',
                       padding: '16px 0',
                       borderBottom: i < 3 ? '1px solid var(--rule)' : 'none',

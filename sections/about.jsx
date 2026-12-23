@@ -12,7 +12,7 @@ function About() {
             <h2 className="section-title">代表紹介。</h2>
           </Reveal>
           <Reveal delay={120}>
-            <div className="italic-en" style={{ fontSize: 14, color: 'var(--ink-500)' }}>
+            <div className="italic-en" style={{ fontSize: 15, color: 'var(--ink-500)' }}>
               Yuichi Yamada — Representative
             </div>
           </Reveal>
@@ -21,8 +21,8 @@ function About() {
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.4fr', gap: 80, alignItems: 'start' }}>
           <Reveal kind="left">
             <div className="hover-image" style={{ position: 'relative', background: 'var(--paper-2)', padding: 18 }}>
-              <img src="profile.jpg" alt="山田裕一"
-                style={{ width: '100%', height: 540, objectFit: 'cover', objectPosition: 'center 22%', display: 'block' }}/>
+              <img src="profile.jpg" alt="山田裕一" className="photo-profile-about"
+                style={{ width: '100%', height: 540, objectFit: 'cover', objectPosition: '34% 22%', display: 'block' }}/>
               <div style={{
                 position: 'absolute', top: -10, right: -10,
                 width: 36, height: 36, background: 'var(--gold-500)',
@@ -48,7 +48,7 @@ function About() {
                     padding: '14px 0', borderBottom: '1px solid var(--rule)',
                     alignItems: 'baseline',
                   }}>
-                    <div className="seq-num" style={{ color: 'var(--ink-500)', fontSize: 11 }}>{k}</div>
+                    <div className="seq-num" style={{ color: 'var(--ink-500)', fontSize: 13 }}>{k}</div>
                     <div className="serif" style={{ fontSize: 16, fontWeight: 500 }}>{v}</div>
                   </div>
                 ))}
@@ -89,7 +89,7 @@ function About() {
                     alignItems: 'baseline',
                   }}>
                     <div className="seq-num" style={{ color: 'var(--gold-600)' }}>{b.k}</div>
-                    <p style={{ fontSize: 16, lineHeight: 2.1, color: 'var(--ink-700)' }}>{b.p}</p>
+                    <p style={{ fontSize: 17, lineHeight: 2.1, color: 'var(--ink-700)' }}>{b.p}</p>
                   </div>
                 </Reveal>
               ))}
@@ -112,7 +112,7 @@ function About() {
                 </p>
                 <div className="italic-en" style={{
                   marginTop: 24, paddingLeft: 56,
-                  fontSize: 13, letterSpacing: '.16em', color: 'var(--gold-500)',
+                  fontSize: 15, letterSpacing: '.16em', color: 'var(--gold-500)',
                 }}>
                   — Yuichi Yamada, Representative
                 </div>

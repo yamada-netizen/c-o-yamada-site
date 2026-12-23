@@ -55,11 +55,35 @@ function KineticTitle({ children, tag = 'h1', className = '', style }) {
   );
 }
 
-/* Mixed kinetic title — accepts array of {text, accent?} */
-function KineticMixed({ parts, tag = 'h1', className = '', style }) {
+/* Mixed kinetic title — accepts array of {text, accent?}
+   phrases=true のときは、改行（\n）と「|」で区切った文節ごとにまとめ、文節の途中では折り返さない
+   （「支援す／る。」のような改行を防ぐ。「|」は画面が狭いときだけ折り返してよい位置） */
+function KineticMixed({ parts, tag = 'h1', className = '', style, phrases = false }) {
   const ref = useReveal();
   const Tag = tag;
   let i = 0;
+  if (phrases) {
+    const groups = [[]];
+    const out = [];
+    parts.forEach((p) => {
+      for (const c of String(p.text)) {
+        if (c === '\n' || c === '|') { groups.push(c === '\n' ? 'br' : 'wbr'); groups.push([]); }
+        else groups[groups.length - 1].push({ c, accent: p.accent });
+      }
+    });
+    groups.forEach((g, gi) => {
+      if (g === 'br') out.push(<br key={`b${gi}`} />);
+      else if (g === 'wbr') out.push(<wbr key={`w${gi}`} />);
+      else if (g.length) out.push(
+        <span key={`g${gi}`} className="kinetic-group">
+          {g.map((x, k) => x.c === ' ' || x.c === '\u3000'
+            ? <span key={k} className="sp" />
+            : <span key={k} className="ch" style={{ '--i': i++, color: x.accent ? 'var(--gold-500)' : undefined }}>{x.c}</span>)}
+        </span>
+      );
+    });
+    return <Tag ref={ref} className={`title-kinetic ${className}`} style={style}>{out}</Tag>;
+  }
   return (
     <Tag ref={ref} className={`title-kinetic ${className}`} style={style}>
       {parts.map((p, pi) => {

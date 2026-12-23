@@ -61,7 +61,7 @@ function Journal() {
               </h2>
             </Reveal>
             <Reveal delay={200}>
-              <p style={{ fontSize: 15, lineHeight: 1.95, color: 'var(--ink-700)', maxWidth: 520, marginTop: 18 }}>
+              <p style={{ fontSize: 17, lineHeight: 1.95, color: 'var(--ink-700)', maxWidth: 520, marginTop: 18 }}>
                 経営の現場で得た気づきや、財務・心理の観点から
                 書いた記事を不定期で公開しています。
               </p>
@@ -69,7 +69,7 @@ function Journal() {
           </div>
           <Reveal delay={280}>
             <a href="https://note.com/fast_sorrel6694" target="_blank" rel="noopener" className="link-underline" style={{
-              fontSize: 13, letterSpacing: '.1em', color: 'var(--ink-900)',
+              fontSize: 15, letterSpacing: '.1em', color: 'var(--ink-900)',
               textDecoration: 'none', fontWeight: 500,
             }}>
               VIEW ALL POSTS &nbsp;→
@@ -78,13 +78,13 @@ function Journal() {
         </div>
 
         {posts === null && !error && (
-          <div style={{ textAlign: 'center', padding: '40px 0', color: 'var(--ink-500)', fontSize: 14 }}>
+          <div style={{ textAlign: 'center', padding: '40px 0', color: 'var(--ink-500)', fontSize: 15 }}>
             記事を読み込み中…
           </div>
         )}
 
         {error && (
-          <div style={{ textAlign: 'center', padding: '40px 0', color: 'var(--ink-500)', fontSize: 14 }}>
+          <div style={{ textAlign: 'center', padding: '40px 0', color: 'var(--ink-500)', fontSize: 15 }}>
             記事の取得に失敗しました。<a href="https://note.com/fast_sorrel6694" target="_blank" rel="noopener" style={{ color: 'var(--ink-900)' }}>noteで直接ご覧ください</a>。
           </div>
         )}

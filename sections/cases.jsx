@@ -47,12 +47,12 @@ function Cases() {
             <h2 className="section-title">
               支援実績。
             </h2>
-            <p style={{ fontSize: 16, color: 'var(--ink-700)', marginTop: 18 }}>
+            <p style={{ fontSize: 17, color: 'var(--ink-700)', marginTop: 18 }}>
               業種を問わず、経営課題の本質に向き合います。
             </p>
           </Reveal>
           <Reveal delay={120}>
-            <div className="italic-en" style={{ fontSize: 14, color: 'var(--ink-500)' }}>
+            <div className="italic-en" style={{ fontSize: 15, color: 'var(--ink-500)' }}>
               4 Industries — 4 Stories
             </div>
           </Reveal>
@@ -94,13 +94,13 @@ function Cases() {
                 </div>
 
                 <div>
-                  <div className="seq-num" style={{ color: 'var(--ink-500)', marginBottom: 14, fontSize: 11 }}>
+                  <div className="seq-num" style={{ color: 'var(--ink-500)', marginBottom: 14, fontSize: 13 }}>
                     支援内容 / SCOPE
                   </div>
                   <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
                     {c.support.map((s, j) => (
                       <li key={j} style={{
-                        fontSize: 13.5, lineHeight: 1.95, color: 'var(--ink-700)',
+                        fontSize: 16, lineHeight: 1.95, color: 'var(--ink-700)',
                         paddingLeft: 16, position: 'relative', marginBottom: 4,
                       }}>
                         <span style={{ position: 'absolute', left: 0, color: 'var(--ink-500)' }}>—</span>
@@ -115,13 +115,13 @@ function Cases() {
                   padding: '22px 26px',
                   borderLeft: '3px solid var(--gold-500)',
                 }}>
-                  <div className="seq-num" style={{ color: 'var(--gold-600)', marginBottom: 14, fontSize: 11 }}>
+                  <div className="seq-num" style={{ color: 'var(--gold-600)', marginBottom: 14, fontSize: 13 }}>
                     Result / 成果
                   </div>
                   <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
                     {c.result.map((r, j) => (
                       <li key={j} className="serif" style={{
-                        fontSize: 15, lineHeight: 1.7, color: 'var(--ink-900)',
+                        fontSize: 16, lineHeight: 1.7, color: 'var(--ink-900)',
                         fontWeight: 600, marginBottom: 6,
                       }}>
                         → {r}

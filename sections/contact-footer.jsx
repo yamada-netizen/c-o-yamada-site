@@ -46,7 +46,7 @@ function ContactForm() {
   }
 
   const labelStyle = {
-    display: 'block', fontSize: 11, letterSpacing: '.1em',
+    display: 'block', fontSize: 13, letterSpacing: '.1em',
     color: 'var(--gold-500)', marginBottom: 8, fontWeight: 500,
   };
 
@@ -95,7 +95,7 @@ function ContactForm() {
         style={{ border: 'none', cursor: submitting ? 'wait' : 'pointer', opacity: submitting ? 0.6 : 1 }}>
         {submitting ? '送信中…' : 'お問い合わせを送信する'} <span className="arrow"></span>
       </button>
-      <div style={{ fontSize: 11, color: 'rgba(255,255,255,.5)', marginTop: 12, lineHeight: 1.7 }}>
+      <div style={{ fontSize: 13, color: 'rgba(255,255,255,.5)', marginTop: 12, lineHeight: 1.7 }}>
         ※ 送信ボタンを押すと、お問い合わせ完了ページへ遷移します。
         2〜3営業日以内に折返しご連絡いたします。
       </div>
@@ -117,6 +117,7 @@ function Contact() {
 
             <KineticMixed
               tag="h2"
+              phrases
               parts={[
                 { text: 'まずは\n' },
                 { text: '無料相談', accent: true },
@@ -157,7 +158,7 @@ function Contact() {
                     }}>
                       yamada@os-coy.com
                     </a>
-                    <div style={{ fontSize: 12, color: 'rgba(255,255,255,.55)', marginTop: 6 }}>
+                    <div style={{ fontSize: 14, color: 'rgba(255,255,255,.55)', marginTop: 6 }}>
                       24時間受付・原則翌営業日までに返信
                     </div>
                   </div>
@@ -174,7 +175,7 @@ function Contact() {
                     <a href="https://lin.ee/RNEUsQ2" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', lineHeight: 0 }}>
                       <img src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png" alt="友だち追加" height="36" style={{ height: 36, width: 'auto', border: 0 }}/>
                     </a>
-                    <div style={{ fontSize: 12, color: 'rgba(255,255,255,.55)', marginTop: 8, lineHeight: 1.8 }}>
+                    <div style={{ fontSize: 14, color: 'rgba(255,255,255,.55)', marginTop: 8, lineHeight: 1.8 }}>
                       公式LINEでもご相談・日程のご連絡を受け付けています。<br/>
                       友だち追加のあと、会社名とお名前をお送りください。
                     </div>
@@ -191,7 +192,7 @@ function Contact() {
                     <div className="serif" style={{ fontSize: 18, fontWeight: 500, color: 'var(--paper)' }}>
                       コンサルティングオフィス山田
                     </div>
-                    <div style={{ fontSize: 12, color: 'rgba(255,255,255,.55)', marginTop: 6 }}>
+                    <div style={{ fontSize: 14, color: 'rgba(255,255,255,.55)', marginTop: 6 }}>
                       群馬県高崎市 — オンライン対応可
                     </div>
                   </div>
@@ -202,7 +203,7 @@ function Contact() {
 
           <div>
             <Reveal delay={300}>
-              <div className="seq-num" style={{ color: 'var(--gold-500)', marginBottom: 22, fontSize: 12 }}>
+              <div className="seq-num" style={{ color: 'var(--gold-500)', marginBottom: 22, fontSize: 14 }}>
                 — Form / お問い合わせフォーム
               </div>
               <ContactForm/>
@@ -232,7 +233,7 @@ function Footer() {
                 Consulting Office YAMADA
               </div>
             </div>
-            <p style={{ fontSize: 13, lineHeight: 2, color: 'rgba(255,255,255,.6)', maxWidth: 380 }}>
+            <p style={{ fontSize: 15, lineHeight: 2, color: 'rgba(255,255,255,.6)', maxWidth: 380 }}>
               財務×心理で中小企業の意思決定を支援。
               群馬県高崎市を拠点に、経営の本質に向き合う伴走型コンサルティングを提供しています。
             </p>
@@ -244,12 +245,12 @@ function Footer() {
             { h: 'Contact', items: [['yamada@os-coy.com', 'mailto:yamada@os-coy.com'], ['群馬県高崎市', null], ['オンライン対応可', null]] },
           ].map((col, ci) => (
             <div key={ci}>
-              <div className="seq-num" style={{ color: 'var(--gold-500)', marginBottom: 22, fontSize: 11 }}>
+              <div className="seq-num" style={{ color: 'var(--gold-500)', marginBottom: 22, fontSize: 13 }}>
                 — {col.h}
               </div>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
                 {col.items.map(([t, h], i) => (
-                  <li key={i} style={{ fontSize: 13, lineHeight: 2.4, color: 'rgba(255,255,255,.78)' }}>
+                  <li key={i} style={{ fontSize: 15, lineHeight: 2.4, color: 'rgba(255,255,255,.78)' }}>
                     {h ? (
                       <a href={h} className="link-underline" style={{ color: 'inherit' }}>{t}</a>
                     ) : t}
@@ -264,7 +265,7 @@ function Footer() {
           marginTop: 80, paddingTop: 28,
           borderTop: '1px solid rgba(255,255,255,.18)',
           display: 'flex', justifyContent: 'space-between', alignItems: 'center',
-          fontSize: 11, color: 'rgba(255,255,255,.45)', letterSpacing: '.06em',
+          fontSize: 13, color: 'rgba(255,255,255,.45)', letterSpacing: '.06em',
         }}>
           <span>© 2026 Consulting Office YAMADA. All rights reserved.</span>
           <span>認定経営革新等支援機関 · 中小企業診断士 · REBT心理士</span>
