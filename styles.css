@@ -1069,4 +1069,6 @@ body { zoom: var(--z); }
   #ai-support .ai-case { padding: 32px 24px !important; gap: 24px !important; }
   #ai-support .ai-case-figure { justify-content: flex-start !important; }
   #ai-support .ai-case .pc-only { display: none; }
+  #ai-support .ai-message { font-size: 20px !important; }
+  #ai-support .ai-message .pc-only { display: none; }
 }

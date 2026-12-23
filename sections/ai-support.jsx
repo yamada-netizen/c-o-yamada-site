@@ -36,11 +36,16 @@ function AiSupport() {
             </Reveal>
           </div>
           <Reveal delay={200}>
-            <p style={{ fontSize: 17, lineHeight: 2.1, color: 'rgba(255,255,255,.82)', maxWidth: 560 }}>
-              業務フローの分析から、AIの活用による生産性の向上まで支援します。
-              道具を入れることが目的ではありません。仕事の流れを見直し、
-              少ない人数でも本来の仕事に時間を使える会社をつくります。
-            </p>
+            <div style={{ maxWidth: 580 }}>
+              <p className="serif ai-message" style={{ fontSize: 23, lineHeight: 1.75, fontWeight: 600, color: 'var(--paper)', marginBottom: 20 }}>
+                人手の限られた小規模な会社こそ、<br className="pc-only"/>AIの活用が大切です。<br/>
+                <span style={{ color: 'var(--gold-500)' }}>AIは、決して難しいものではありません。</span>
+              </p>
+              <p style={{ fontSize: 17, lineHeight: 2.1, color: 'rgba(255,255,255,.82)' }}>
+                業務フローの分析から、AIの活用による生産性の向上まで、現場に合わせて一緒に進めます。
+                少ない人数でも、本来の仕事に時間を使える会社をつくります。
+              </p>
+            </div>
           </Reveal>
         </div>
 
@@ -71,7 +76,7 @@ function AiSupport() {
             <div>
               <div className="seq-num" style={{ color: 'var(--gold-500)', marginBottom: 16 }}>— Case Study</div>
               <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap', marginBottom: 18 }}>
-                <span style={{ fontSize: 14, color: 'var(--paper)', border: '1px solid rgba(255,255,255,.35)', padding: '4px 12px' }}>建具製造業</span>
+                <span style={{ fontSize: 14, color: 'var(--paper)', border: '1px solid rgba(255,255,255,.35)', padding: '4px 12px' }}>製造業</span>
                 <span className="serif" style={{ fontSize: 15, color: 'rgba(255,255,255,.7)' }}>支援事例</span>
               </div>
               <div className="serif" style={{ fontSize: 24, fontWeight: 600, lineHeight: 1.6 }}>
