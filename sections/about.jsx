@@ -7,7 +7,7 @@ function About() {
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: 80 }}>
           <Reveal>
             <div className="section-num" style={{ marginBottom: 24 }}>
-              <span className="gold-mark"></span>§ 06 — About
+              <span className="gold-mark"></span>§ 07 — About
             </div>
             <h2 className="section-title">代表紹介。</h2>
           </Reveal>

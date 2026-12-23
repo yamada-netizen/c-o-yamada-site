@@ -15,7 +15,7 @@ function Flow() {
         <div style={{ display: 'flex', alignItems: 'baseline', gap: 36, marginBottom: 80 }}>
           <Reveal>
             <div className="section-num">
-              <span className="gold-mark"></span>§ 10 — Flow
+              <span className="gold-mark"></span>§ 11 — Flow
             </div>
           </Reveal>
           <Reveal delay={120}>

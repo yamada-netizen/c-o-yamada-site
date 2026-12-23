@@ -994,8 +994,8 @@ h1, h2, h3, h4, .section-title, .flow-title, .journal-title { text-wrap: balance
 p, li, .flow-desc, .journal-excerpt { text-wrap: pretty; }
 .kinetic-group { white-space: nowrap; }
 
-/* 横幅が中くらいの画面（〜1320px）では、メニューをロゴの下の2段目に回して詰まらないようにする */
-@media (max-width: 1320px) and (min-width: 961px) {
+/* 横幅が中くらいの画面（〜1440px）では、メニューをロゴの下の2段目に回して詰まらないようにする */
+@media (max-width: 1440px) and (min-width: 961px) {
   .site-header .inner { flex-wrap: wrap; row-gap: 8px; }
   .site-header .nav-links { order: 3; width: 100%; justify-content: center; gap: 28px; }
   .site-header.scrolled .inner { padding: 10px 48px; }
@@ -1049,3 +1049,17 @@ p, li, .flow-desc, .journal-excerpt { text-wrap: pretty; }
 @media (min-width: 2800px) { :root { --z: 1.45; } }
 @media (min-width: 3400px) { :root { --z: 1.75; } }
 body { zoom: var(--z); }
+
+/* AI活用支援: 活用の例（濃い緑の背景の上） */
+.ai-examples { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 12px; }
+.ai-examples li {
+  font-size: 16px; color: var(--paper);
+  border: 1px solid rgba(255,255,255,.28); padding: 9px 18px;
+}
+@media (max-width: 960px) {
+  /* 3つの手順は縦に積むので、右の罫線を消す */
+  #ai-support .ai-step { border-right: none !important; padding: 28px 4px 32px !important; }
+}
+@media (max-width: 640px) {
+  .ai-examples li { font-size: 15px; padding: 8px 14px; }
+}

@@ -7,7 +7,7 @@ function Service() {
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: 64 }}>
           <Reveal>
             <div className="section-num" style={{ marginBottom: 24 }}>
-              <span className="gold-mark"></span>§ 09 — Service
+              <span className="gold-mark"></span>§ 10 — Service
             </div>
             <h2 className="section-title">
               経営伴走型<br/>
